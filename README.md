@@ -10,6 +10,12 @@ Ensure you have ROS 2 Humble installed on your system.
 
 Install necessary system dependencies:
 ```bash
+wget https://raw.githubusercontent.com/kobuki-base/kobuki_ftdi/devel/60-kobuki.rules
+sudo cp 60-kobuki.rules /etc/udev/rules.d
+
+sudo service udev reload
+sudo service udev restart
+
 cd ~/skuba_ws/src/
 git clone https://github.com/NapatzZ/skuba-kobuki-driver.git
 sudo apt-get update
