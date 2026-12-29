@@ -1,5 +1,7 @@
 .settings
 build/
+/install/
+/log/
 bin/
 lib/
 *.swp
